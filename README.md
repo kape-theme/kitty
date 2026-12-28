@@ -54,7 +54,7 @@ Kape is a warm, dark color scheme for **Kitty** terminal emulator, rooted in cof
 
 | Color | Normal | Bright |
 |-------|--------|--------|
-| Black | `#060505` | `#1e1c1a` |
+| Black | `#0d0c0b` | `#24221f` |
 | Red | `#b53535` | `#c94040` |
 | Green | `#b4c76e` | `#cad98a` |
 | Yellow | `#e7bb5c` | `#f0cc7a` |
